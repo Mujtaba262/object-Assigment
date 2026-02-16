@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <Script>
+
+        // Question no 1
+        let student = {
+            name: "Mujtaba khan",
+            age: 17,
+            city: "Sukkur"
+        };
+
+        //    dot notation
+        document.write(student.name + "<br>");
+
+        //    bracket notation
+        document.write(student["city"] + "<br>");
+
+
+
+        // Question no 2
+        let employees = [
+            { name: "Ali Khan", department: "HR", salary: 50000 },
+            { name: "Sara Ahmed", department: "Finance", salary: 65000 },
+            { name: "Bilal Hussain", department: "IT", salary: 80000 }
+        ];
+
+
+        document.write("Second Employee Name:", employees[1].name + "<br>");
+
+
+        document.write("Third Employee Salary:", employees[2].salary + "<br>");
+
+        // Question no 3
+            
+const product = {
+    Title: "Wireless Mouse",
+    Price: 1500, 
+    Category: "Electronics"
+};
+
+for (let key in product) {
+    if (product.hasOwnProperty(key)) { 
+        document.write(`${key}: ${product[key]}<br>`);
+    }
+}
+
+// Question no 4
+let user = {
+    name: "Mujtaba Khan",
+    email: "mujtaba.khan@example.com",
+    skills: ["JavaScript", "HTML", "CSS", "React"]
+};
+
+let firstSkill = user.skills[0];
+let lastSkill = user.skills[user.skills.length - 1];
+
+document.write( firstSkill + "<br>");
+document.write( lastSkill + "<br>");
+
+// Question no 5
+let car = {
+    brand: "Toyota",
+    model: "Corolla",
+    year: 2022,
+    color: "White"
+};
+
+
+let keys = Object.keys(car);
+
+document.write( keys + "<br>");
+
+document.write(keys.length + "<br>");
+
+// Question no 6
+let book = {
+    title: "The Pragmatic Programmer",
+    author: "Andrew Hunt & David Thomas",
+    price: 45.99
+};
+
+
+let values = Object.values(book);
+
+for (let value of values) {
+    document.write(value + "<br>");
+}
+
+// Question no 7
+
+let x = {
+OrderId: "101",
+CustomerName: "John Doe",
+totalAmount: 250,
+};
+document.write(JSON.stringify(x));
+
+// question no 8
+
+let students = [
+  { name: "Mujtaba", marks: 85 },
+  { name: "Raza", marks: 81 },
+  { name: "Ashraf", marks: 92 },
+  { name: "Sara", marks: 60 }
+];
+
+
+document.write("Students scoring above 80:");
+for (let i = 0; i < students.length; i++) {
+  if (students[i].marks > 80) {
+    document.write(students[i].name + " - " + students[i].marks + "<br>");
+  }
+}
+// question no 9
+
+let company = {
+    companyName: "Tech Solutions Inc.",
+    location: "Pakistan",
+    employees: [
+        { name: "Johnson", position: "Developer" },
+        { name: "Smith", position: "Designer" },
+        { name: "Brown", position: "Project Manager" }
+    ]
+};
+
+document.write("Company Name: " + company.companyName + "<br>");
+
+document.write("Employee Names:<br>");
+company.employees.forEach(employee => {
+    document.write(employee.name + "<br>");
+});
+
+
+    </Script>
+</body>
+
+</html>
